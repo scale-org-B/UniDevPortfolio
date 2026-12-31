@@ -1,0 +1,89 @@
+{
+  "locali": {
+    "VP": {
+      "tariffa": 10
+    },
+    "MudJ": {
+      "tariffa": 40
+    },
+    "Arco Romano": {
+      "tariffa": 50
+    },
+    "Folaghe": {
+      "tariffa": 50
+    }
+  },
+  "extra": {
+    "altrò": {
+      "tariffa": 50
+    }
+  },
+  "MESI_COMPLETATI": {
+    "APRILE": {
+      "turni": {
+        "MudJ": 2
+      },
+      "arbitraggi": [],
+      "pagamenti": [[80, "MudJ"]],
+      "mance": [[10, "MudJ"]]
+    },
+    "MAGGIO": {
+      "turni": {
+        "VP": 38,
+        "MudJ": 12
+      },
+      "arbitraggi": [],
+      "pagamenti": [[380, "VP"], [480, "MudJ"]],
+      "mance": [[10, "MudJ"]]
+    },
+    "GIUGNO": {
+      "turni": {
+        "VP": 12,
+        "MudJ": 22,
+        "altrò": 1
+      },
+      "arbitraggi": [[150, "Torneo 1,5 g"], [100, "Torneo disabili"]],
+      "pagamenti": [[150, "Torneo 1,5 g"], [100, "Torneo disabili"], [120, "Eden"], [50, "altrò"], [1000, "MudJ"]],
+      "mance": [[10, "MudJ"], [20, "MudJ"]]
+    },
+    "LUGLIO": {
+      "turni": {
+        "VP": 0,
+        "MudJ": 11,
+        "Arco Romano": 16
+      },
+      "arbitraggi": [],
+      "pagamenti": [[440, "MudJ"], [800, "Arco Romano"]],
+      "mance": [[20, "MudJ"], [67, "Arco Romano"]]
+    },
+    "AGOSTO": {
+      "turni": {
+        "VP": 35,
+        "MudJ": 0,
+        "Arco Romano": 2
+      },
+      "arbitraggi": [],
+      "pagamenti": [[350, "VP"], [100, "Arco Romano"]],
+      "mance": [[15, "Arco Romano"]]
+    }
+  },
+  "MESI": {
+    "SETTEMBRE": {
+      "turni": {
+        "VP": 35,
+        "MudJ": 0,
+        "Arco Romano": 2,
+        "Folaghe": 0
+      },
+      "arbitraggi": [],
+      "pagamenti": [[350, "VP"], [100, "Arco Romano"], [50, "Folaghe"]],
+      "mance": [[15, "Arco Romano"]]
+    }
+  },
+  "straordinario": {},
+  "risparmi": {
+    "luogo": "conto",
+    "saldo": 2000.0
+  },
+  "obiettivo": 5000
+}

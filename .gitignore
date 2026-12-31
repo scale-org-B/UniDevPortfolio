@@ -1,0 +1,98 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*.tmp
+*.temp
+*.bak
+*.code-workspace
+
+# IDE metadata and local configuration
+**/.idea/
+**/.settings/
+**/nbproject/private/
+local.properties
+
+# Logs and crash dumps
+*.log
+core
+core.*
+
+# C and C++ build outputs
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+!FileProgrammi/asim.exe
+!FileProgrammi/asimtool.exe
+*.out
+*.gch
+*.pch
+
+# Java, Gradle and Android outputs
+.gradle/
+**/build/
+**/out/
+**/gen/
+*.class
+*.apk
+*.ap_
+*.iml
+*.ipr
+*.iws
+*.jks
+*.cxx/
+captures/
+crashlytics.properties
+fabric.properties
+**/crashlytics-build.properties
+
+# Gradle Wrapper JARs are downloadable; keep wrapper properties tracked.
+**/gradle-wrapper.jar
+
+# Python environments, bytecode and test/tool caches
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Rust build output
+target/
+
+# Node.js dependencies and generated output
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Generated frontend/build output and coverage
+.next/
+dist/
+coverage/
+
+# Jupyter generated state
+.ipynb_checkpoints/
+
+# Local environment variables (keep example templates)
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Local access credentials
+ProgettoLSO24-25/Accessi.txt
